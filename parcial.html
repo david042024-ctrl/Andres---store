@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AD Sneakers - Mas que un calzado, una declaracion</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #111;
+    }
+
+    header {
+      background-color: #000;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 24px;
+      letter-spacing: 2px;
+      color: #e50914;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #e50914;
+    }
+
+    section {
+      width: 1620px;
+      text-align: center;
+    }
+
+    #inicio {
+      background: url('banner\ AD.jpeg') center/cover no-repeat;
+      color: white;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #inicio h2 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    #inicio p {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    #inicio button {
+      background: #e50914;
+      border: none;
+      padding: 10px 25px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    #inicio button:hover {
+      background: #ff1f1f;
+    }
+
+    #productos {
+      background-color: #f9f9f9;
+    }
+
+    .productos-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .producto {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: transform 0.3s;
+    }
+
+    .producto:hover {
+      transform: translateY(-5px);
+    }
+
+    .producto img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .producto h3 {
+      margin: 15px 0 5px;
+    }
+
+    .producto button {
+      background: #000;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .producto button:hover {
+      background: #e50914;
+    }
+
+    #sobre {
+      background: #fff;
+      color: #000;
+    }
+
+    #sobre p {
+      max-width: 700px;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+
+    #contacto {
+      background: #f2f2f2;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      max-width: 400px;
+      margin: 0 auto;
+    }
+
+    input, textarea {
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button.enviar {
+      background: #e50914;
+      border: none;
+      padding: 10px;
+      color: #fff;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    button.enviar:hover {
+      background: #ff1f1f;
+    }
+
+    footer {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>AD Sneakers</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#sobre">Sobre Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h2>Corre con Estilo</h2>
+    <p>Rendimiento, diseño y comodidad. Cada paso cuenta.</p>
+    <button onclick="scrollToSection('productos')">Ver Productos</button>
+  </section>
+
+  <section id="productos">
+    <h1> Nuestros Productos </h1>
+    <h1>↕</h1>
+    
+   
+    <div class="productos-container">
+      <div class="producto">
+        <img src="black.webp" alt="Nike Court Vision Low ">
+        <h3>Nike Court Vision Low </h3>
+        <p>$200.000 COP</p>
+        <button onclick="agregarCarrito('Nike Court Vision Low ')">Añadir al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="nike blanco.webp" alt="Nike Air Max TL 2.5">
+        <h3>Nike Air Max TL 2.5</h3>
+        <p>$150.000 COP</p>
+        <button onclick="agregarCarrito('Nike Air Max TL 2.5')">Añadir al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="jordan s.webp" alt="Jordan Spizike Low">
+        <h3>Jordan Spizike Low</h3>
+        <p>$280.000 COP</p>
+        <button onclick="agregarCarrito('Jordan Spizike Low')">Añadir al carrito</button>
+      </div>
+      
+      <div class="producto">
+        <img src="ss.webp" alt="Nike Runner">
+        <h3>Nike Air Force</h3>
+        <p>$150.000 COP</p>
+        <button onclick="agregarCarrito('Nike Air Force')">Añadir al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="marron.webp" alt="Nike C1TY Premium">
+        <h3>Nike C1TY Premium</h3>
+        <p>$190.000 COP</p>
+        <button onclick="agregarCarrito('Nike C1TY Premium')">Añadir al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="jordan.webp" alt="Air Jordan 1 Mid Se">
+        <h3>Air Jordan 1 Mid Se</h3>
+        <p>$230.000 COP</p>
+        <button onclick="agregarCarrito('Air Jordan 1 Mid Se')">Añadir al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="zapaa.webp" alt="Nike Dunk Low Retro SE">
+        <h3>Nike Dunk Low Retro SE</h3>
+        <p>$460.000 COP</p>
+        <button onclick="agregarCarrito('Nike Dunk Low Retro SE')">Añadir al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="verde.webp" alt="Nike Air Force 1 07 LV8">
+        <h3>Nike Air Force 1 '07 LV8</h3>
+        <p>$650.000 COP</p>
+        <button onclick="agregarCarrito('Nike Air Force 1 07 LV8')">Añadir al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="rosa.webp" alt="Nike Dunk Low SE">
+        <h3>Nike Dunk Low SE</h3>
+        <p>$120.000 COP</p>
+        <button onclick="agregarCarrito('Nike Dunk Low SE')">Añadir al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="azul.webp" alt="Nike SB Alleyoop">
+        <h3>Nike SB Alleyoop</h3>
+        <p>$170.000 COP</p>
+        <button onclick="agregarCarrito('Nike SB Alleyoop')">Añadir al carrito</button>
+      </div>
+
+
+
+    </div>
+  </section>
+
+  <section id="sobre">
+    ----------------------------------------------------------------------------------
+    <h2>Sobre Nosotros</h2>
+    <p>Somos AD Sneakers para la comunidad de sneakerheads que exige lo mejor de Nike en colaboraciones y ediciones limitadas. Entendemos el hype y la frustración de la reventa, por eso nos dedicamos a ofrecer una selección auténtica, exclusiva y de entrega inmediata.
+
+        Desde las Air Jordan más raras hasta las últimas collabs de diseñador, encuentra en AD Sneakers ese par que define tu estilo y le da valor a tu vitrina.
+        </p>
+        ------------------------------------------------------------------------------
+        <h1>Logo</h1>
+        <img src="logoo.png" alt="">
+  </section>
+
+  <section id="contacto">
+    <h2>Contáctanos</h2>
+    <form onsubmit="enviarFormulario(event)">
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo" required>
+      <textarea placeholder="Tu mensaje..." required></textarea>
+      <button type="submit" class="enviar">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>AD Sneakers | Bueno, Bonito y Barato.</p>
+  </footer>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function agregarCarrito(producto) {
+      alert(producto + " añadido al carrito 🛒");
+    }
+
+    function enviarFormulario(event) {
+      event.preventDefault();
+      alert("Gracias por contactarnos, estamos en contacto contigo ");
+    }
+  </script>
+
+</body>
+</html>
